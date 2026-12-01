@@ -1,0 +1,6 @@
+Bestellpositionen: 3 neu, 0 unverändert.
+Wareneingänge: 3 neu, 0 unverändert.
+Auftrag;Artikel;Bestellt;Geliefert;Offen
+B-100;CLIP-1;8;5;3
+B-100;MAPPE-2;4;4;0
+B-200;CLIP-1;6;0;6
