@@ -1,10 +1,12 @@
-# Lieferabgleich mit Python und SQLite
+# LieferCheck
+
+Teillieferungen mit Python und SQLite abgleichen.
 
 Ein Versandlager erwartet acht Packungen Klammern. Zwei Teillieferungen bringen erst zwei und dann drei Packungen. Das Programm zeigt die drei noch offenen Packungen und erkennt, wenn dieselbe Lieferdatei erneut eingelesen wird. Alle Belege, Artikel und Bestellungen in diesem Projekt sind frei erfunden.
 
-## Lernziel für KW 49
+## Bestellungen und Teillieferungen verknüpfen
 
-Die [vorherige Arbeitsprobe zur Produktdatenprüfung](https://github.com/canerconnect/produktdaten-und-auditberichte/tree/main/produktdaten) prüft einzelne CSV-Zeilen und erkennt doppelte Artikelnummern in einer Datei. Hier wird die Prüfung über mehrere Dateien und Programmstarts hinweg fortgesetzt. SQLite verbindet jede Lieferung über Auftrag und Artikel mit genau einer Bestellposition. Ein `LEFT JOIN` im Bericht zeigt auch Artikel, für die noch keine Lieferung eingetroffen ist.
+Die [vorherige Arbeitsprobe zur Produktdatenprüfung](https://github.com/canerconnect/DatenAudit/tree/main/produktdaten) prüft einzelne CSV-Zeilen und erkennt doppelte Artikelnummern in einer Datei. Hier wird die Prüfung über mehrere Dateien und Programmstarts hinweg fortgesetzt. SQLite verbindet jede Lieferung über Auftrag und Artikel mit genau einer Bestellposition. Ein `LEFT JOIN` im Bericht zeigt auch Artikel, für die noch keine Lieferung eingetroffen ist.
 
 Eine Lieferdatei gilt als vollständig gebucht, wenn jede ihrer Zeilen passt. Ein identischer Beleg zählt nur einmal. Meldet eine spätere Zeile mehr Stück als noch offen sind, nimmt eine Transaktion alle neuen Buchungen dieser Datei zurück. Die Tests machen beide Regeln nachvollziehbar.
 
@@ -72,3 +74,5 @@ Ergänze `--nur-offene` beim Befehl `bericht`. Schreibe zuerst einen Test mit de
 ## Entstehung
 
 Die Ausgangsversion dieses Lernprojekts einschließlich Quelltext, Beispieldaten, Anleitung und Tests wurde mit KI erstellt. Eigene Erweiterungen lassen sich mit einem Test und einem separaten Commit dokumentieren.
+
+<!-- portfolio-week: 2026-W49 -->
